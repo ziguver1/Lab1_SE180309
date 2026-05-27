@@ -1,0 +1,281 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>API</name>
+    </assembly>
+    <members>
+        <member name="M:API.Controllers.CoursesController.GetCourses(Services.Models.Requests.QueryParameters)">
+            <summary>
+            Get a paginated list of courses
+            </summary>
+            <remarks>
+            Supports searching (by courseName, subjectCode, subjectName, semesterName), sorting, paging, field selection, and expansion.
+            </remarks>
+            <param name="query">Query filtering, sorting, pagination, field selection, and expansion parameters.</param>
+            <response code="200">Successfully retrieved list of courses.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.CoursesController.GetCourseById(System.Int32)">
+            <summary>
+            Get a course by its ID
+            </summary>
+            <remarks>
+            Returns the complete details of a specific course, including its list of enrollments.
+            </remarks>
+            <param name="id">The unique ID of the course.</param>
+            <response code="200">Successfully retrieved the course.</response>
+            <response code="404">Course not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.CoursesController.CreateCourse(Services.Models.Requests.CreateCourseRequest)">
+            <summary>
+            Create a new course
+            </summary>
+            <param name="request">The course creation request model.</param>
+            <response code="201">Successfully created the course.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.CoursesController.UpdateCourse(System.Int32,Services.Models.Requests.UpdateCourseRequest)">
+            <summary>
+            Update an existing course
+            </summary>
+            <param name="id">The unique ID of the course to update.</param>
+            <param name="request">The course update request model.</param>
+            <response code="200">Successfully updated the course.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="404">Course not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.CoursesController.DeleteCourse(System.Int32)">
+            <summary>
+            Delete a course by its ID
+            </summary>
+            <param name="id">The unique ID of the course to delete.</param>
+            <response code="200">Successfully deleted the course.</response>
+            <response code="404">Course not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.CoursesController.GetCourseEnrollments(System.Int32,Services.Models.Requests.QueryParameters)">
+            <summary>
+            Get enrollments of a specific course
+            </summary>
+            <remarks>
+            Supports searching (by student name, email, enrollment status), sorting, paging, field selection, and expansion (e.g. expand=student).
+            </remarks>
+            <param name="id">The unique ID of the course.</param>
+            <param name="query">Query parameters for searching, sorting, paging, selection, and expansion.</param>
+            <response code="200">Successfully retrieved the list of enrollments.</response>
+            <response code="404">Course not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.EnrollmentsController.GetEnrollments(Services.Models.Requests.QueryParameters)">
+            <summary>
+            Get a paginated list of enrollments
+            </summary>
+            <remarks>
+            Supports searching (by status, student name, course name), sorting, paging, field selection, and expansion (e.g. expand=student,course).
+            </remarks>
+            <param name="query">Query filtering, sorting, pagination, selection, and expansion parameters.</param>
+            <response code="200">Successfully retrieved list of enrollments.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.EnrollmentsController.GetEnrollmentById(System.Int32)">
+            <summary>
+            Get an enrollment by its ID
+            </summary>
+            <remarks>
+            Returns the complete details of a specific enrollment, including the related student and course details.
+            </remarks>
+            <param name="id">The unique ID of the enrollment.</param>
+            <response code="200">Successfully retrieved the enrollment.</response>
+            <response code="404">Enrollment not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.EnrollmentsController.CreateEnrollment(Services.Models.Requests.CreateEnrollmentRequest)">
+            <summary>
+            Create a new enrollment
+            </summary>
+            <param name="request">The enrollment creation request model.</param>
+            <response code="201">Successfully created the enrollment.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.EnrollmentsController.UpdateEnrollment(System.Int32,Services.Models.Requests.UpdateEnrollmentRequest)">
+            <summary>
+            Update an existing enrollment
+            </summary>
+            <param name="id">The unique ID of the enrollment to update.</param>
+            <param name="request">The enrollment update request model.</param>
+            <response code="200">Successfully updated the enrollment.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="404">Enrollment not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.EnrollmentsController.DeleteEnrollment(System.Int32)">
+            <summary>
+            Delete an enrollment by its ID
+            </summary>
+            <param name="id">The unique ID of the enrollment to delete.</param>
+            <response code="200">Successfully deleted the enrollment.</response>
+            <response code="404">Enrollment not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SemestersController.GetSemesters(Services.Models.Requests.QueryParameters)">
+            <summary>
+            Get a paginated list of semesters
+            </summary>
+            <remarks>
+            Supports searching (by semesterName), sorting, paging, field selection, and expansion.
+            </remarks>
+            <param name="query">Query filtering, sorting, pagination, selection, and expansion parameters.</param>
+            <response code="200">Successfully retrieved list of semesters.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SemestersController.GetSemesterById(System.Int32)">
+            <summary>
+            Get a semester by its ID
+            </summary>
+            <remarks>
+            Returns the complete details of a specific semester, including its list of courses.
+            </remarks>
+            <param name="id">The unique ID of the semester.</param>
+            <response code="200">Successfully retrieved the semester.</response>
+            <response code="404">Semester not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SemestersController.CreateSemester(Services.Models.Requests.CreateSemesterRequest)">
+            <summary>
+            Create a new semester
+            </summary>
+            <param name="request">The semester creation request model.</param>
+            <response code="201">Successfully created the semester.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SemestersController.UpdateSemester(System.Int32,Services.Models.Requests.UpdateSemesterRequest)">
+            <summary>
+            Update an existing semester
+            </summary>
+            <param name="id">The unique ID of the semester to update.</param>
+            <param name="request">The semester update request model.</param>
+            <response code="200">Successfully updated the semester.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="404">Semester not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SemestersController.DeleteSemester(System.Int32)">
+            <summary>
+            Delete a semester by its ID
+            </summary>
+            <param name="id">The unique ID of the semester to delete.</param>
+            <response code="200">Successfully deleted the semester.</response>
+            <response code="404">Semester not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.StudentsController.GetStudents(Services.Models.Requests.QueryParameters)">
+            <summary>
+            Get a paginated list of students
+            </summary>
+            <remarks>
+            Supports searching (by fullName, email), sorting, paging, field selection, and expansion.
+            </remarks>
+            <param name="query">Query filtering, sorting, pagination, selection, and expansion parameters.</param>
+            <response code="200">Successfully retrieved list of students.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.StudentsController.GetStudentById(System.Int32)">
+            <summary>
+            Get a student by their ID
+            </summary>
+            <remarks>
+            Returns the complete details of a specific student, including their list of enrollments.
+            </remarks>
+            <param name="id">The unique ID of the student.</param>
+            <response code="200">Successfully retrieved the student.</response>
+            <response code="404">Student not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.StudentsController.CreateStudent(Services.Models.Requests.CreateStudentRequest)">
+            <summary>
+            Create a new student
+            </summary>
+            <param name="request">The student creation request model.</param>
+            <response code="201">Successfully created the student.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.StudentsController.UpdateStudent(System.Int32,Services.Models.Requests.UpdateStudentRequest)">
+            <summary>
+            Update an existing student
+            </summary>
+            <param name="id">The unique ID of the student to update.</param>
+            <param name="request">The student update request model.</param>
+            <response code="200">Successfully updated the student.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="404">Student not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.StudentsController.DeleteStudent(System.Int32)">
+            <summary>
+            Delete a student by their ID
+            </summary>
+            <param name="id">The unique ID of the student to delete.</param>
+            <response code="200">Successfully deleted the student.</response>
+            <response code="404">Student not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SubjectsController.GetSubjects(Services.Models.Requests.QueryParameters)">
+            <summary>
+            Get a paginated list of subjects
+            </summary>
+            <remarks>
+            Supports searching (by subjectCode, subjectName), sorting, paging, field selection, and expansion.
+            </remarks>
+            <param name="query">Query filtering, sorting, pagination, selection, and expansion parameters.</param>
+            <response code="200">Successfully retrieved list of subjects.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SubjectsController.GetSubjectById(System.Int32)">
+            <summary>
+            Get a subject by its ID
+            </summary>
+            <remarks>
+            Returns the complete details of a specific subject, including its list of courses.
+            </remarks>
+            <param name="id">The unique ID of the subject.</param>
+            <response code="200">Successfully retrieved the subject.</response>
+            <response code="404">Subject not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SubjectsController.CreateSubject(Services.Models.Requests.CreateSubjectRequest)">
+            <summary>
+            Create a new subject
+            </summary>
+            <param name="request">The subject creation request model.</param>
+            <response code="201">Successfully created the subject.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SubjectsController.UpdateSubject(System.Int32,Services.Models.Requests.UpdateSubjectRequest)">
+            <summary>
+            Update an existing subject
+            </summary>
+            <param name="id">The unique ID of the subject to update.</param>
+            <param name="request">The subject update request model.</param>
+            <response code="200">Successfully updated the subject.</response>
+            <response code="400">Invalid input parameters.</response>
+            <response code="404">Subject not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+        <member name="M:API.Controllers.SubjectsController.DeleteSubject(System.Int32)">
+            <summary>
+            Delete a subject by its ID
+            </summary>
+            <param name="id">The unique ID of the subject to delete.</param>
+            <response code="200">Successfully deleted the subject.</response>
+            <response code="404">Subject not found.</response>
+            <response code="500">Internal server error.</response>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,1057 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|solutionrelative:api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\queryparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\queryparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|solutionrelative:api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\api\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|solutionrelative:api\\controllers\\subjectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\api\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|solutionrelative:api\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\api\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|solutionrelative:api\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\api\\controllers\\semesterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|solutionrelative:api\\controllers\\semesterscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|solutionrelative:api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\implements\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\implements\\subjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\implements\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\implements\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\implements\\semesterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\implements\\semesterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\implements\\enrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\implements\\enrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\implements\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\implements\\courseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\interfaces\\ienrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\interfaces\\ienrollmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\interfaces\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\interfaces\\isemesterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\interfaces\\isemesterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\interfaces\\isubjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\interfaces\\isubjectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\implements\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\implements\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\implements\\subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\implements\\subjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\implements\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\implements\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\implements\\semesterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\implements\\semesterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\implements\\enrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\implements\\enrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\entities\\semester.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\entities\\semester.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A38DA8FB-412B-4A79-A39D-6CC544211137}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\enrollmentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\enrollmentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\studentshortresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\studentshortresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\semesterresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\semesterresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\subjectresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\subjectresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\courseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\courseresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\courseshortresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\courseshortresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\updateenrollmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\updateenrollmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\createenrollmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\createenrollmentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\updatesemesterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\updatesemesterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\createsemesterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\createsemesterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\updatesubjectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\updatesubjectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\createsubjectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\createsubjectrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\updatecourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\updatecourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\createcourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\createcourserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\interfaces\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\interfaces\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\interfaces\\ienrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\interfaces\\ienrollmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\interfaces\\isubjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\interfaces\\isubjectrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\interfaces\\isemesterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\interfaces\\isemesterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\businessmodels\\studentbusinessmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\businessmodels\\studentbusinessmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\createstudentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\createstudentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\data\\lmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\data\\lmsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\studentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\studentresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\enrollmentshortresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\enrollmentshortresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\paginationmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\paginationmetadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\requests\\updatestudentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\requests\\updatestudentrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\models\\responses\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\models\\responses\\pagedresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\entities\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\entities\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\repositories\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88266A29-BF13-48D7-9AAE-F1FA0EE28E30}|Repositories\\Repositories.csproj|solutionrelative:repositories\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|d:\\fpt_learning2026\\fpt_ky8\\prn232\\lms\\services\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E41FDD53-29FF-45DB-A45F-A82D7B314BE3}|Services\\Services.csproj|solutionrelative:services\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "API\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-25T00:48:54.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SemestersController.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\SemestersController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\SemestersController.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\SemestersController.cs",
+              "RelativeToolTip": "API\\Controllers\\SemestersController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAmwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:10:21.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\StudentsController.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "API\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:17:37.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SubjectsController.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\SubjectsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\SubjectsController.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\SubjectsController.cs",
+              "RelativeToolTip": "API\\Controllers\\SubjectsController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:09:59.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAFIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:18:10.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "API.csproj",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\API.csproj",
+              "RelativeDocumentMoniker": "API\\API.csproj",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\API.csproj",
+              "RelativeToolTip": "API\\API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-24T19:30:05.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Services.csproj",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Services.csproj",
+              "RelativeDocumentMoniker": "Services\\Services.csproj",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Services.csproj",
+              "RelativeToolTip": "Services\\Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-24T19:25:45.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QueryParameters.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\QueryParameters.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\QueryParameters.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\QueryParameters.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\QueryParameters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:07:51.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\CoursesController.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "API\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:09:33.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EnrollmentsController.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\EnrollmentsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\EnrollmentsController.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\Controllers\\EnrollmentsController.cs",
+              "RelativeToolTip": "API\\Controllers\\EnrollmentsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA9wEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:10:47.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SubjectService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\SubjectService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\SubjectService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\SubjectService.cs",
+              "RelativeToolTip": "Services\\Implements\\SubjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:08:02.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\StudentService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\StudentService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\StudentService.cs",
+              "RelativeToolTip": "Services\\Implements\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:00:46.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SemesterService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\SemesterService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\SemesterService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\SemesterService.cs",
+              "RelativeToolTip": "Services\\Implements\\SemesterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:08:25.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EnrollmentService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\EnrollmentService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\EnrollmentService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\EnrollmentService.cs",
+              "RelativeToolTip": "Services\\Implements\\EnrollmentService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:08:57.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CourseService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\CourseService.cs",
+              "RelativeDocumentMoniker": "Services\\Implements\\CourseService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Implements\\CourseService.cs",
+              "RelativeToolTip": "Services\\Implements\\CourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:07:22.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IEnrollmentService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\IEnrollmentService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IEnrollmentService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\IEnrollmentService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IEnrollmentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:06:57.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\ICourseService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICourseService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\ICourseService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICourseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:05:30.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IStudentService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:00:31.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ISemesterService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\ISemesterService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ISemesterService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\ISemesterService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ISemesterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:06:32.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ISubjectService.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\ISubjectService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ISubjectService.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Interfaces\\ISubjectService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ISubjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:06:02.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implements\\CourseRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\CourseRepository.cs",
+              "RelativeToolTip": "Repositories\\Implements\\CourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:53:00.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SubjectRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\SubjectRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implements\\SubjectRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\SubjectRepository.cs",
+              "RelativeToolTip": "Repositories\\Implements\\SubjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:53:58.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implements\\StudentRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\StudentRepository.cs",
+              "RelativeToolTip": "Repositories\\Implements\\StudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:39:17.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SemesterRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\SemesterRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implements\\SemesterRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\SemesterRepository.cs",
+              "RelativeToolTip": "Repositories\\Implements\\SemesterRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:55:41.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EnrollmentRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\EnrollmentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implements\\EnrollmentRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Implements\\EnrollmentRepository.cs",
+              "RelativeToolTip": "Repositories\\Implements\\EnrollmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:56:36.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Semester.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Semester.cs",
+              "RelativeDocumentMoniker": "Repositories\\Entities\\Semester.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Semester.cs",
+              "RelativeToolTip": "Repositories\\Entities\\Semester.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:32:44.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-24T20:18:48.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EnrollmentResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\EnrollmentResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\EnrollmentResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\EnrollmentResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\EnrollmentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:05:00.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StudentShortResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\StudentShortResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\StudentShortResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\StudentShortResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\StudentShortResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:04:42.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SemesterResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\SemesterResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\SemesterResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\SemesterResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\SemesterResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:04:22.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SubjectResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\SubjectResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\SubjectResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\SubjectResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\SubjectResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:04:02.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CourseResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\CourseResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\CourseResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\CourseResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\CourseResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:03:41.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CourseShortResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\CourseShortResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\CourseShortResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\CourseShortResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\CourseShortResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:03:20.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UpdateEnrollmentRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateEnrollmentRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\UpdateEnrollmentRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateEnrollmentRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\UpdateEnrollmentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:02:57.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CreateEnrollmentRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateEnrollmentRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\CreateEnrollmentRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateEnrollmentRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\CreateEnrollmentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:02:35.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UpdateSemesterRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateSemesterRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\UpdateSemesterRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateSemesterRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\UpdateSemesterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:02:15.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CreateSemesterRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateSemesterRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\CreateSemesterRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateSemesterRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\CreateSemesterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:01:54.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UpdateSubjectRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateSubjectRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\UpdateSubjectRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateSubjectRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\UpdateSubjectRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:01:38.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreateSubjectRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateSubjectRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\CreateSubjectRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateSubjectRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\CreateSubjectRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:01:20.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UpdateCourseRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateCourseRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\UpdateCourseRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateCourseRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\UpdateCourseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:00:44.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreateCourseRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateCourseRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\CreateCourseRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateCourseRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\CreateCourseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T22:00:12.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IEnrollmentRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\IEnrollmentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IEnrollmentRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\IEnrollmentRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IEnrollmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:56:01.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ICourseRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\ICourseRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ICourseRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\ICourseRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\ICourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:51:59.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ISubjectRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\ISubjectRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ISubjectRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\ISubjectRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\ISubjectRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:53:31.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:38:45.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ISemesterRepository.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\ISemesterRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ISemesterRepository.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Interfaces\\ISemesterRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\ISemesterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T21:55:16.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CreateStudentRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateStudentRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\CreateStudentRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\CreateStudentRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\CreateStudentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:07:38.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "LmsDbContext.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Data\\LmsDbContext.cs",
+              "RelativeDocumentMoniker": "Repositories\\Data\\LmsDbContext.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Data\\LmsDbContext.cs",
+              "RelativeToolTip": "Repositories\\Data\\LmsDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIkAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:36:09.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "StudentBusinessModel.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\BusinessModels\\StudentBusinessModel.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\BusinessModels\\StudentBusinessModel.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\BusinessModels\\StudentBusinessModel.cs",
+              "RelativeToolTip": "Services\\Models\\BusinessModels\\StudentBusinessModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:45:42.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "PaginationMetadata.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\PaginationMetadata.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\PaginationMetadata.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\PaginationMetadata.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\PaginationMetadata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:08:08.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\ApiResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\ApiResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:07:59.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "EnrollmentShortResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\EnrollmentShortResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\EnrollmentShortResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\EnrollmentShortResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\EnrollmentShortResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:08:02.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UpdateStudentRequest.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateStudentRequest.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Requests\\UpdateStudentRequest.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Requests\\UpdateStudentRequest.cs",
+              "RelativeToolTip": "Services\\Models\\Requests\\UpdateStudentRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:07:54.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "StudentResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\StudentResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\StudentResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\StudentResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\StudentResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:08:11.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PagedResponse.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\PagedResponse.cs",
+              "RelativeDocumentMoniker": "Services\\Models\\Responses\\PagedResponse.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Models\\Responses\\PagedResponse.cs",
+              "RelativeToolTip": "Services\\Models\\Responses\\PagedResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T20:08:05.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Repositories\\Entities\\Enrollment.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Enrollment.cs",
+              "RelativeToolTip": "Repositories\\Entities\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:33:50.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Repositories\\Entities\\Student.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Student.cs",
+              "RelativeToolTip": "Repositories\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:33:25.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "Repositories\\Entities\\Course.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Course.cs",
+              "RelativeToolTip": "Repositories\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:33:14.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Subject.cs",
+              "RelativeDocumentMoniker": "Repositories\\Entities\\Subject.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Entities\\Subject.cs",
+              "RelativeToolTip": "Repositories\\Entities\\Subject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:33:05.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Class1.cs",
+              "RelativeDocumentMoniker": "Repositories\\Class1.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Repositories\\Class1.cs",
+              "RelativeToolTip": "Repositories\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:24:24.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Class1.cs",
+              "RelativeDocumentMoniker": "Services\\Class1.cs",
+              "ToolTip": "D:\\FPT_Learning2026\\FPT_Ky8\\PRN232\\LMS\\Services\\Class1.cs",
+              "RelativeToolTip": "Services\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T19:24:06.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

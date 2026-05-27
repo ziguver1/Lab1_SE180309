@@ -1,0 +1,28 @@
+services:
+  lms-api:
+    build:
+      context: .
+      dockerfile: API/Dockerfile
+    container_name: lms-api
+    ports:
+      - "8081:8080"
+    depends_on:
+      - lms-db
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=lms-db,1433;Database=LmsDb;User Id=sa;Password=Your_password123!;TrustServerCertificate=True;
+
+  lms-db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: lms-sql-server
+    ports:
+      - "14330:1433"
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=Your_password123!
+    volumes:
+      - lms_sql_data:/var/opt/mssql
+
+volumes:
+  lms_sql_data:
